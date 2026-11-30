@@ -1,3 +1,5 @@
+## Link Deployment di Streamlit: https://uas-machine-learning-ifxj5urhyhfux5myupbluh.streamlit.app/
+
 # 🌱 Klasifikasi Penyakit Daun Kacang — Panduan Menjalankan di Lokal
 
 Aplikasi web untuk mengklasifikasikan daun kacang ke dalam tiga kelas —
